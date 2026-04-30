@@ -42,7 +42,7 @@
 Right now there are two main things eating my time, and they feed into each other:
 
 - **AI Quantitative Research Assistant** — an AI-powered tool I'm building to accelerate the full systematic strategy development cycle. The whole point is to remove the steps where you can fool yourself: automated bias audits, out-of-sample validation, Monte Carlo stress testing, and a built-in prop firm simulator. I use this tool on my own strategies before they go anywhere near live capital.
-- **Trading systematically on prop firms** — multi-strategy portfolio of uncorrelated systematic strategies (SPY/TLT and QQQ/TQQQ rebalancing systems, plus discretionary ES/NQ intraday). All of it goes through the same pipeline: research → backtest → forward test → live deployment. Bootstrapped Monte Carlo on every strategy before it touches a live account.
+- **Trading systematically on prop firms** — multi-strategy portfolio of uncorrelated systematic strategies. All of it goes through the same pipeline: research → backtest → forward test → live deployment. Bootstrapped Monte Carlo on every strategy before it touches a live account.
 
 Outside of those, I also keep small public learning repos as a way to think out loud and have receipts for the patterns I keep using.
 
@@ -67,13 +67,11 @@ Status: actively under development.
 
 ### 💸 Prop Firm Empire *(private)*
 
-A multi-strategy systematic trading portfolio of three uncorrelated strategies, run across multiple prop firm accounts for capital-efficient diversification.
+A multi-strategy systematic trading portfolio of uncorrelated strategies, run across multiple prop firm accounts for capital-efficient diversification. The individual strategies are kept private; the aggregate portfolio numbers are below.
 
-| Strategy | Edge | CAGR | Sharpe | Trades |
+| Portfolio | CAGR | Max Drawdown | Sharpe | Trades |
 |---|---|---|---|---|
-| **SPY/TLT Rebalancing** | Exploits institutional end-of-month rebalancing flows between stocks and bonds | 16.4% | 1.44 | 275+ |
-| **QQQ/TQQQ Rebalancing** | Targets end-of-day rebalancing of leveraged QQQ on ≥1% days | >23.86% | >1.12 | 800+ |
-| **ES & NQ Futures Intraday** | Discretionary intraday using technical, fundamental, orderflow (volume profile, footprint, Bookmap) | — | ~1.67 | ~62% win rate, ~1.95 avg R/R |
+| **Prop Firm Empire** (combined) | 24.63% | 14.68% | 1.46 | 8000+ |
 
 Pipeline: research → backtest → forward test → live deployment, with bootstrapped Monte Carlo stress-testing across thousands of return paths and custom prop firm simulators that optimize pass time, cost, and expected value.
 
