@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Focus-Systematic_Trading-1f6feb?style=flat-square&logo=tradingview&logoColor=white" />
   <img src="https://img.shields.io/badge/Markets-US_Equities_/_Futures-3776ab?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Stack-Python_/_C++_/_TS-22c55e?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mode-Build_in_public-f59e0b?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mode-Build_in_private-f59e0b?style=flat-square" />
 </p>
 
 ---
